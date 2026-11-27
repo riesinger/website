@@ -1,30 +1,34 @@
 ---
 title: Aktiv verwaltete Fonds
-summary: Bei einem aktiven Fonds wählt ein Management die Anlagen nach einer festgelegten Strategie aus.
+summary: Ein Fondsmanagement wählt die Anlagen nach einer festgelegten Strategie aus.
 weight: 7
 category: market
-label: Auswahl abgeben
-benefit: Management übernimmt die Auswahl
-drawback: Höhere Kosten ohne Erfolgsgarantie
+label: Mit Fondsmanagement
+benefit: Auswahl übernimmt das Management
+drawback: Höhere Kosten, Erfolg nicht garantiert
+risk: Je nach Strategie
+riskDetail: Ein Fonds mit kurzlaufenden Anleihen guter Schuldner schwankt meist weniger als ein Aktienfonds. Das Risiko hängt davon ab, was der Fonds kauft, nicht davon, dass er aktiv verwaltet wird.
+expectedReturn: Je nach Strategie, abzüglich Kosten
+returnDetail: Als grobe Schätzung dient die erwartete Rendite des Markts, in den der Fonds investiert, abzüglich der laufenden Kosten. Viele aktive Fonds schneiden nach Kosten schlechter ab als ihr Vergleichsindex.
 benefits:
-  - Keine eigene Auswahl jedes einzelnen Wertpapiers nötig
-  - Verschiedene Anlagen in einem Fonds kombinierbar
+  - Keine eigene Auswahl einzelner Wertpapiere
+  - Verschiedene Anlagen in einem Produkt
 drawbacks:
-  - Häufig höhere laufende Kosten und Ausgabeaufschläge
-  - Management kann schlechter als der Vergleichsmarkt abschneiden
+  - Oft höhere laufende Kosten und Ausgabeaufschlag
+  - Kann schlechter abschneiden als der Vergleichsmarkt
 ---
 
-## So funktioniert’s
+## So funktioniert es
 
-Ein [Fonds](/finance-intro/glossar/#fonds) sammelt Geld vieler Menschen und legt es gemeinsam an. Beim aktiven Fonds entscheidet ein Management über Käufe und Verkäufe, etwa von Aktien, Anleihen oder Immobilien, je nach Strategie.
+Ein [Fonds](/finance-intro/glossar/#fonds) sammelt das Geld vieler Anleger und legt es gemeinsam an. Beim aktiven Fonds entscheidet ein Management, welche Aktien, Anleihen oder Immobilien gekauft und verkauft werden.
 
-## Wann passt das?
+## Wofür es sich eignet
 
-Wenn du die Auswahl abgeben möchtest und die konkrete Strategie sowie ihre Kosten nachvollziehen kannst. Ob Laufzeit und [Risiko](/finance-intro/glossar/#risiko) passen, hängt von den enthaltenen Anlagen ab, nicht vom Wort „Fonds“.
+Wenn du eine bestimmte Strategie nutzen willst, die kein ETF abbildet, und ihre Kosten kennst. Wie riskant der Fonds ist und wie lange du anlegen solltest, hängt von seinen Anlagen ab.
 
-## Gut zu wissen
+## Worauf du achten solltest
 
-Aktive Verwaltung garantiert keine bessere [Rendite](/finance-intro/glossar/#rendite) als ein passender Vergleichsindex. Prüfe das Basisinformationsblatt auf Risiken, laufende Kosten und mögliche Erfolgsgebühren; bei offenen Immobilienfonds gelten besondere Halte- und Rückgabefristen. [Sondervermögen](/finance-intro/glossar/#sondervermoegen) ist keine Zusage, dass du deinen Einsatz zurückbekommst.
+Prüfe im Basisinformationsblatt Risikoklasse, laufende Kosten, Ausgabeaufschlag und mögliche Erfolgsgebühren. Offene Immobilienfonds haben Mindesthalte- und Kündigungsfristen. Als [Sondervermögen](/finance-intro/glossar/#sondervermoegen) ist das Fondsvermögen bei einer Pleite der Fondsgesellschaft geschützt, aber nicht vor Kursverlusten.
 
 ## Quellen
 

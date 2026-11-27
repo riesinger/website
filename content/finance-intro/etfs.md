@@ -1,31 +1,36 @@
 ---
 title: ETFs
-summary: Ein breit gestreuter Aktien-ETF bündelt Beteiligungen an vielen Unternehmen in einem Fonds.
+summary: Ein Aktien-ETF bildet einen Index nach und enthält damit Aktien vieler Unternehmen.
 weight: 6
 category: market
-label: Breit gestreut anlegen
-benefit: Viele Unternehmen in einem Fonds
-drawback: Auch breite Märkte können stark fallen
+label: Indexfonds
+benefit: Viele Unternehmen mit einem Kauf
+drawback: Fällt mit dem gesamten Markt
+risk: Hoch bei Aktien-ETFs
+riskDetail: Ein Welt-Aktien-ETF verteilt das Geld auf sehr viele Unternehmen in vielen Ländern. Gegen einen allgemeinen Börseneinbruch schützt das nicht; Verlustphasen können mehrere Jahre dauern.
+expectedReturn: Langfristig ca. 6 % pro Jahr
+returnDetail: Finanztip rechnet für weltweite Aktien-ETFs langfristig mit rund 6 % pro Jahr, vor Kosten, Steuern und Inflation. Das ist ein Durchschnitt über viele Jahre, kein Wert für ein einzelnes Jahr, und gilt nicht für Branchen- oder Länder-ETFs.
 benefits:
-  - Streuung über viele Länder und Branchen möglich
-  - Meist geringere laufende Kosten als aktive Fonds
+  - Breite Streuung über Länder und Branchen
+  - Meist niedrigere Kosten als aktive Fonds
 drawbacks:
-  - Starke und langjährige Verlustphasen möglich
-  - Kein Schutz vor allgemeinen Börsenverlusten
+  - Mehrjährige Verlustphasen möglich
+  - Kein Schutz bei fallenden Gesamtmärkten
 ---
 
-## So funktioniert’s
+## So funktioniert es
 
-Ein [ETF](/finance-intro/glossar/#etf) ist ein börsengehandelter Fonds; hier geht es um Aktien-ETFs, die einen breiten [Index](/finance-intro/glossar/#index) nachbilden. Du kaufst Anteile über ein [Depot](/finance-intro/glossar/#depot), einmalig oder regelmäßig per [Sparplan](/finance-intro/glossar/#sparplan).
+Ein [ETF](/finance-intro/glossar/#etf) ist ein börsengehandelter Fonds. Ein Aktien-ETF bildet die Entwicklung eines [Index](/finance-intro/glossar/#index) nach festen Regeln nach, ohne dass ein Fondsmanagement einzelne Aktien auswählt. Du kaufst Anteile über ein [Depot](/finance-intro/glossar/#depot), einmalig oder per [Sparplan](/finance-intro/glossar/#sparplan).
 
-## Wann passt das?
+## Wofür es sich eignet
 
-Wenn du langfristig an vielen Unternehmen beteiligt sein möchtest, ohne jede Aktie selbst auszuwählen. Dafür brauchst du Geld, auf das du lange verzichten kannst, und die Bereitschaft, auch deutliche Kursverluste auszuhalten.
+Für langfristigen Vermögensaufbau, wenn du das Geld mindestens 15 Jahre nicht brauchst und zwischenzeitliche Verluste aushältst.
 
-## Gut zu wissen
+## Worauf du achten solltest
 
-Nicht jeder ETF ist breit gestreut: Branchen-, Themen- oder einzelne Länder-ETFs können stark konzentriert sein, und es gibt auch ETFs auf andere Anlageklassen. Vergleiche die [Kostenquote (TER)](/finance-intro/glossar/#ter) und zusätzliche Handelskosten; [Sondervermögen](/finance-intro/glossar/#sondervermoegen) schützt nicht vor Kursverlusten. [Ausschüttende](/finance-intro/glossar/#ausschuettend) und [thesaurierende](/finance-intro/glossar/#thesaurierend) Varianten unterscheiden sich darin, wie sie Erträge verwenden.
+Nicht jeder ETF ist breit gestreut: Branchen-, Themen- und Länder-ETFs setzen auf wenige Bereiche. Vergleiche die [Kostenquote (TER)](/finance-intro/glossar/#ter) und die Handelskosten. [Ausschüttende](/finance-intro/glossar/#ausschuettend) ETFs zahlen Erträge aus, [thesaurierende](/finance-intro/glossar/#thesaurierend) legen sie wieder an. Als [Sondervermögen](/finance-intro/glossar/#sondervermoegen) ist das Fondsvermögen bei einer Pleite der Fondsgesellschaft geschützt, nicht aber vor Kursverlusten.
 
 ## Quellen
 
 - [Verbraucherzentrale: Welche Vorteile und Nachteile haben ETFs?](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/welche-vorteile-und-nachteile-haben-etfs-16603)
+- [Finanztip: Langfristige Renditeannahme für weltweite Aktien-ETFs](https://www.finanztip.de/indexfonds-etf/etf-rendite/)

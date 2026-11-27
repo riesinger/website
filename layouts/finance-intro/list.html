@@ -1,30 +1,30 @@
 {{ define "main" }}
 <main id="content" class="frame overview">
     <section class="intro" aria-labelledby="intro-title">
-        <span class="eyebrow">Einfach anfangen</span>
-        <h1 id="intro-title">Dein Geld. Dein Verständnis.</h1>
+        <span class="eyebrow">Für Einsteiger</span>
+        <h1 id="intro-title">Geldanlagen im Vergleich</h1>
         <div class="intro-copy">{{ .Content }}</div>
-        <a class="button" href="#geldanlagen">Geldanlagen kennenlernen {{ partial "icon" "arrow" }}</a>
-        <a class="text-link" href="/finance-intro/glossar/">Ein Begriff ist neu? Zum Glossar</a>
+        <a class="button" href="#geldanlagen">Zu den Geldanlagen {{ partial "icon" "arrow" }}</a>
+        <a class="text-link" href="/finance-intro/glossar/">Begriffe im Glossar</a>
     </section>
 
     <section class="basics" aria-labelledby="basics-title">
         <div class="section-heading compact">
             <h2 id="basics-title">Drei Fragen für jede Geldanlage</h2>
-            <p>Mehr Ertrag, weniger Risiko, jederzeit verfügbar? Nicht alles geht gleichzeitig.</p>
+            <p>Mehr Rendite bedeutet meist mehr Risiko oder eine längere Bindung.</p>
         </div>
         <div class="basics-grid">
             <a href="/finance-intro/glossar/#risiko" class="basic-card">
-                <span class="basic-title">Wie sicher ist mein Geld? {{ partial "icon" "arrow" }}</span>
-                <span>Risiko: Wie viel kann ich verlieren?</span>
+                <span class="basic-title">Risiko {{ partial "icon" "arrow" }}</span>
+                <span>Wie viel kann ich verlieren, und wodurch?</span>
             </a>
             <a href="/finance-intro/glossar/#rendite" class="basic-card">
-                <span class="basic-title">Was kann daraus werden? {{ partial "icon" "arrow" }}</span>
-                <span>Rendite: Was bringt die Anlage – nach Kosten?</span>
+                <span class="basic-title">Rendite {{ partial "icon" "arrow" }}</span>
+                <span>Was bleibt nach Kosten übrig?</span>
             </a>
             <a href="/finance-intro/glossar/#liquiditaet" class="basic-card">
-                <span class="basic-title">Wann brauche ich das Geld? {{ partial "icon" "arrow" }}</span>
-                <span>Verfügbarkeit: Wie schnell komme ich wieder dran?</span>
+                <span class="basic-title">Verfügbarkeit {{ partial "icon" "arrow" }}</span>
+                <span>Wie schnell komme ich an mein Geld?</span>
             </a>
         </div>
     </section>
@@ -33,11 +33,12 @@
         <nav class="section-nav" aria-label="Geldanlagen und Begriffe">
             <a href="#klassisch">Klassisch sparen</a>
             <a href="#markt">Am Markt investieren</a>
-            <a href="/finance-intro/glossar/">Begriffe nachschlagen {{ partial "icon" "external" }}</a>
+            <a href="/finance-intro/glossar/">Glossar {{ partial "icon" "external" }}</a>
         </nav>
+        <p class="comparison-note">Die Risikostufen sind eine grobe Einordnung nach möglichen Verlusten, keine offizielle Bewertung. Renditeangaben sind Richtwerte oder Beispiele, keine Zusagen; Prozentwerte gelten vor Steuern und Inflation. Annahmen und Quellen stehen auf den Detailseiten.</p>
         {{ range slice
-            (dict "id" "klassisch" "category" "classic" "icon" "shield" "title" "Klassisch sparen" "subtitle" "Zinsen vereinbaren, Geld zurücklegen." "description" "Meist ohne tägliche Kursschwankungen. Dafür können Zinsen niedrig sein oder dein Geld länger gebunden bleiben.")
-            (dict "id" "markt" "category" "market" "icon" "chart" "title" "Am Markt investieren" "subtitle" "An Unternehmen und Märkten teilhaben." "description" "Wertpapiere können Erträge bringen, aber auch an Wert verlieren. Wie groß das Risiko ist, hängt von der konkreten Anlage ab.")
+            (dict "id" "klassisch" "category" "classic" "icon" "shield" "title" "Klassisch sparen" "subtitle" "Konten und Verträge bei Banken und Bausparkassen." "description" "Kein Kursrisiko, Guthaben bis 100.000 Euro je Person und Bank gesetzlich geschützt. Dafür sind die Zinsen oft niedrig oder das Geld ist gebunden.")
+            (dict "id" "markt" "category" "market" "icon" "chart" "title" "Am Markt investieren" "subtitle" "Wertpapiere und Gold." "description" "Der Wert ändert sich mit dem Marktpreis. Wie stark, hängt von der Anlage ab: Ein Geldmarktfonds schwankt kaum, eine Einzelaktie stark.")
         }}
         <section id="{{ .id }}" class="investment-section" aria-labelledby="{{ .id }}-title">
             <div class="category-heading">
@@ -51,22 +52,23 @@
                     <div class="card-heading"><span class="tag">{{ .Params.label }}</span>{{ partial "icon" "arrow" }}</div>
                     <h3 data-transition-title>{{ .Title }}</h3>
                     <p class="card-summary">{{ .Params.summary }}</p>
+                    {{ partial "investment-metrics" (dict "params" .Params) }}
                     <dl class="card-tradeoffs">
                         <div><dt><span class="sr-only">Vorteil</span>{{ partial "icon" "plus" }}</dt><dd>{{ .Params.benefit }}</dd></div>
                         <div><dt><span class="sr-only">Nachteil</span>{{ partial "icon" "minus" }}</dt><dd>{{ .Params.drawback }}</dd></div>
                     </dl>
-                    <span class="card-more">Kurz erklärt <span class="sr-only">: {{ .Title }}</span></span>
+                    <span class="card-more">Details <span class="sr-only">: {{ .Title }}</span></span>
                 </a>
                 {{ end }}
             </div>
         </section>
         {{ end }}
-        <aside class="note">{{ partial "icon" "info" }}<p>„Klassisch“ und „modern“ sind keine festen Anlageklassen. Aktien gibt es schon lange; ETFs sind selbst Fonds. Die Einteilung hilft nur beim Einstieg.</p></aside>
+        <aside class="note">{{ partial "icon" "info" }}<p>Die beiden Gruppen dienen der Orientierung und sind keine Anlageklassen: ETFs und Geldmarktfonds sind zum Beispiel ebenfalls Fonds.</p></aside>
     </div>
 
     <section class="glossary-callout" aria-labelledby="glossary-title">
         <span class="category-icon">{{ partial "icon" "book" }}</span>
-        <div><h2 id="glossary-title">Kein Fachwort soll dich aufhalten.</h2><p>Broker, Depot oder Inflation? Kurz nachschlagen, dann weiterlesen.</p>
+        <div><h2 id="glossary-title">Glossar</h2><p>Fachbegriffe wie Depot, TER oder Einlagensicherung, jeweils in ein bis zwei Sätzen.</p>
             <div class="term-links"><a href="/finance-intro/glossar/#broker">Broker</a><a href="/finance-intro/glossar/#depot">Depot</a><a href="/finance-intro/glossar/#inflation">Inflation</a><a href="/finance-intro/glossar/">Alle Begriffe →</a></div>
         </div>
     </section>

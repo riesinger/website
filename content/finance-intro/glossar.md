@@ -1,89 +1,87 @@
 ---
-title: Finanzbegriffe einfach erklärt
-summary: Die wichtigsten Wörter rund ums Sparen und Anlegen in kurzen Sätzen.
+title: Finanzbegriffe
+summary: Begriffe zum Sparen und Anlegen, kurz erklärt.
 weight: 99
 category: glossary
 ---
 
-Du musst diese Begriffe nicht auswendig lernen. Mit der Suchfunktion deines Browsers (Strg+F oder ⌘+F) findest du ein Wort schnell wieder.
-
 ## Aktie {#aktie}
 
-Ein kleiner Eigentumsanteil an einem Unternehmen. Du kannst durch steigende Kurse und Dividenden Geld verdienen, aber auch deinen gesamten Einsatz verlieren.
+Ein Anteil an einem Unternehmen. Du kannst an steigenden Kursen und Dividenden verdienen oder deinen ganzen Einsatz verlieren.
 
 ## Ausschüttend {#ausschuettend}
 
-Ein ausschüttender Fonds zahlt Erträge regelmäßig an dich aus. Die Höhe ist nicht garantiert; für eine Wiederanlage musst du dich selbst kümmern oder eine automatische Wiederanlage einrichten.
+Ein ausschüttender Fonds zahlt Erträge regelmäßig an dich aus. Die Höhe ist nicht garantiert; wieder anlegen musst du sie selbst.
 
 ## Broker {#broker}
 
-Ein Anbieter, über den du Wertpapiere kaufen und verkaufen kannst. Häufig gehört ein Depot dazu; Gebühren und Handelsmöglichkeiten unterscheiden sich.
+Ein Anbieter, über den du Wertpapiere kaufst und verkaufst. Meist gehört ein Depot dazu; Gebühren und Handelsplätze unterscheiden sich.
 
 ## Depot {#depot}
 
-Das Konto für deine Wertpapiere, etwa Aktien und Fondsanteile. Geld für Käufe und Verkaufserlöse läuft normalerweise über ein separates Verrechnungskonto.
+Das Konto für deine Wertpapiere. Geld für Käufe und Verkaufserlöse läuft über ein separates Verrechnungskonto.
 
 ## Diversifikation {#diversifikation}
 
-Du verteilst dein Geld auf verschiedene Anlagen, Unternehmen, Branchen oder Länder. Das verringert die Abhängigkeit von einzelnen Anlagen, verhindert aber nicht alle Verluste.
+Du verteilst dein Geld auf verschiedene Anlagen, Branchen und Länder. Das senkt die Abhängigkeit von einzelnen Anlagen, verhindert aber nicht alle Verluste.
 
 ## Einlagensicherung {#einlagensicherung}
 
-Die gesetzliche Einlagensicherung schützt bei erfassten Instituten grundsätzlich insgesamt bis zu 100.000 Euro je Person und Bank, zum Beispiel auf Tagesgeld-, Festgeld- und Sparkonten. Prüfe Bank und Sicherungssystem: Nicht jedes Produkt ist eine geschützte Einlage, und Kursverluste von Wertpapieren sind nicht abgesichert.
+Schützt Guthaben auf Tagesgeld-, Festgeld- und Sparkonten bei einer Bankpleite bis 100.000 Euro je Person und Bank. Kursverluste von Wertpapieren deckt sie nicht ab.
 
 ## ETF {#etf}
 
-ETF steht für „Exchange Traded Fund“, also börsengehandelter Fonds; viele ETFs bilden einen Index nach. Das sagt allein noch nichts über breite Streuung aus: Ein Themen-ETF kann auf wenige Bereiche konzentriert sein.
+Exchange Traded Fund: ein börsengehandelter Fonds, der meist einen Index nachbildet. Breit gestreut ist er nur, wenn der Index es ist; Themen-ETFs setzen oft auf wenige Bereiche.
 
 ## Fonds {#fonds}
 
-Ein gemeinsamer Anlagetopf, an dem du Anteile kaufst. Je nach Strategie investiert er beispielsweise in Aktien, Anleihen oder Immobilien; ETFs sind ebenfalls Fonds.
+Ein gemeinsamer Anlagetopf, an dem du Anteile kaufst. Je nach Strategie investiert er in Aktien, Anleihen, Immobilien oder Geldmarktpapiere. Auch ETFs sind Fonds.
 
 ## Freistellungsauftrag {#freistellungsauftrag}
 
-Damit beauftragst du eine Bank, Kapitalerträge bis zum zugewiesenen Betrag ohne Abzug von Kapitalertragsteuer auszuzahlen. Alle deine Freistellungsaufträge zusammen dürfen den für dich geltenden Sparer-Pauschbetrag nicht übersteigen.
+Damit weist du deine Bank an, Kapitalerträge bis zu einem festgelegten Betrag ohne Abzug von Kapitalertragsteuer auszuzahlen. Alle Freistellungsaufträge zusammen dürfen deinen Sparer-Pauschbetrag nicht übersteigen.
 
 ## Index {#index}
 
-Eine Kennzahl für die Entwicklung einer nach festen Regeln ausgewählten Gruppe von Anlagen. Ein Aktienindex kann viele Länder abdecken oder sich nur auf ein Land oder eine Branche beschränken.
+Eine Kennzahl, die die Entwicklung einer nach festen Regeln ausgewählten Gruppe von Wertpapieren abbildet. Ein Aktienindex kann weltweit sein oder sich auf ein Land oder eine Branche beschränken.
 
 ## Inflation {#inflation}
 
-Das allgemeine Preisniveau steigt: Für denselben Geldbetrag kannst du weniger kaufen. Auch wenn dein Kontostand wächst, kann seine Kaufkraft sinken, wenn Preise stärker steigen als dein Ertrag nach Kosten und Steuern.
+Die Preise steigen, und du bekommst für denselben Betrag weniger. Steigen die Preise stärker als dein Ertrag nach Kosten und Steuern, verliert dein Geld an Kaufkraft.
 
 ## Kostenquote (TER) {#ter}
 
-Die „Total Expense Ratio“ nennt bestimmte jährlich anfallende Fondskosten als Prozentsatz des Fondsvermögens; sie werden aus dem Fonds bezahlt. Trotz des Namens sind nicht alle Kosten enthalten, etwa Handelsgebühren deines Brokers und Transaktionskosten innerhalb des Fonds.
+Total Expense Ratio: die jährlichen laufenden Kosten eines Fonds in Prozent des Fondsvermögens; sie werden direkt aus dem Fonds bezahlt. Handelsgebühren deines Brokers und Transaktionskosten im Fonds sind nicht enthalten.
 
 ## Liquidität {#liquiditaet}
 
-Wie schnell du eine Anlage zu Geld machen und darüber verfügen kannst. Schnelle Verkäuflichkeit bedeutet nicht, dass du ohne Verlust verkaufen kannst.
+Wie schnell du eine Anlage zu Geld machen kannst. Schnell verkaufen heißt nicht ohne Verlust verkaufen.
 
 ## Rendite {#rendite}
 
-Der Gewinn oder Verlust einer Anlage im Verhältnis zum eingesetzten Geld, meist als Prozentwert pro Jahr angegeben. Achte darauf, ob Kosten, Steuern und Inflation bereits berücksichtigt sind; ein Guthabenzins allein beschreibt nicht jede Rendite.
+Gewinn oder Verlust im Verhältnis zum eingesetzten Geld, meist in Prozent pro Jahr. Prüfe, ob Kosten, Steuern und Inflation schon abgezogen sind.
 
 ## Risiko {#risiko}
 
-Die Möglichkeit, dass sich deine Anlage schlechter entwickelt als erwartet und du Geld verlierst. Dazu gehören etwa Kursschwankungen, Zahlungsausfälle und der Verlust von Kaufkraft.
+Die Möglichkeit, dass sich eine Anlage schlechter entwickelt als erwartet und du Geld verlierst, etwa durch Kursverluste, Zahlungsausfälle oder Inflation.
 
 ## Sondervermögen {#sondervermoegen}
 
-Bei entsprechend ausgestalteten Investmentfonds wird das Fondsvermögen getrennt vom eigenen Vermögen der Fondsgesellschaft gehalten und gehört bei deren Insolvenz nicht zur Insolvenzmasse. Das schützt nicht vor Kursverlusten oder Ausfällen der Anlagen im Fonds.
+Das Vermögen eines Investmentfonds wird getrennt vom Vermögen der Fondsgesellschaft verwahrt. Geht die Gesellschaft pleite, bleibt es den Anlegern erhalten; vor Kursverlusten schützt das nicht.
 
 ## Sparplan {#sparplan}
 
-Du investierst automatisch regelmäßig einen festgelegten Betrag, etwa in einen ETF. Das erleichtert die Routine, garantiert aber weder Gewinn noch einen günstigen Kaufpreis.
+Du investierst automatisch regelmäßig einen festen Betrag, zum Beispiel monatlich in einen ETF. Gewinne oder günstige Kaufkurse garantiert das nicht.
 
 ## Thesaurierend {#thesaurierend}
 
-Ein thesaurierender Fonds behält Erträge im Fonds und legt sie wieder an, statt sie dir auszuzahlen. Das kann den Zinseszinseffekt unterstützen, macht die Anlage aber weder risikofrei noch automatisch steuerfrei.
+Ein thesaurierender Fonds legt Erträge automatisch wieder an, statt sie auszuzahlen. Steuern fallen trotzdem an.
 
 ## Zinseszins {#zinseszins}
 
-Wenn gutgeschriebene Zinsen mit angelegt werden, können sie selbst wieder Zinsen verdienen. Bei Fonds kann die Wiederanlage von Erträgen ähnlich wirken, ihre zukünftigen Erträge und Kurse sind aber nicht fest zugesagt.
+Gutgeschriebene Zinsen werden mit angelegt und bringen selbst wieder Zinsen. Bei Fonds wirkt die Wiederanlage von Erträgen ähnlich, aber ohne feste Zusage.
 
-## Quellen zum Weiterlesen
+## Quellen
 
 - [BaFin: Einlagensicherung und Anlegerentschädigung](https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/einlagensicherung-anlegerentschaedigung/einlagensicherung-anlegerentschaedigung_node.html)
 - [Verbraucherzentrale: Investmentfonds – Grundlagen, Kosten und Steuern](https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/investmentfonds-das-wichtigste-im-ueberblick-16618)

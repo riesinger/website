@@ -2,7 +2,7 @@
 <main id="content" class="frame topic-page">
     <a class="back-link" href="/finance-intro/{{ if eq .Params.category "classic" }}#klassisch{{ else if eq .Params.category "market" }}#markt{{ end }}">{{ partial "icon" "back" }} Zur Übersicht</a>
     <header class="topic-header">
-        <span class="eyebrow">{{ if eq .Params.category "glossary" }}Zum Nachschlagen{{ else if eq .Params.category "classic" }}Klassisch sparen{{ else }}Am Markt investieren{{ end }}</span>
+        <span class="eyebrow">{{ if eq .Params.category "glossary" }}Glossar{{ else if eq .Params.category "classic" }}Klassisch sparen{{ else }}Am Markt investieren{{ end }}</span>
         <h1>{{ .Title }}</h1>
         <p>{{ .Params.summary }}</p>
     </header>
@@ -13,6 +13,7 @@
         {{ end }}{{ end }}
     </nav>
     {{ else }}
+    {{ partial "investment-metrics" (dict "params" .Params "detail" true) }}
     <div class="tradeoff-grid">
         <section class="tradeoff-panel" aria-labelledby="benefits-title">
             <h2 id="benefits-title">{{ partial "icon" "plus" }} Vorteile</h2>
@@ -26,9 +27,9 @@
     {{ end }}
     <article class="reading{{ if eq .Params.category "glossary" }} glossary{{ end }}">{{ .Content }}</article>
     {{ if ne .Params.category "glossary" }}
-    <aside class="note">{{ partial "icon" "book" }}<p>Ein Begriff ist unklar? Im <a href="/finance-intro/glossar/">Glossar</a> findest du kurze Erklärungen.</p></aside>
+    <aside class="note">{{ partial "icon" "book" }}<p>Fachbegriffe erklärt das <a href="/finance-intro/glossar/">Glossar</a>.</p></aside>
     <nav class="related-topics" aria-label="Weitere Geldanlagen">
-        <h2>Auch interessant</h2>
+        <h2>Weitere Anlagen in dieser Gruppe</h2>
         <div class="term-links">{{ range where .Parent.RegularPages "Params.category" .Params.category }}{{ if ne .RelPermalink $.RelPermalink }}<a href="{{ .RelPermalink }}">{{ .Title }} →</a>{{ end }}{{ end }}</div>
     </nav>
     {{ end }}

@@ -1,30 +1,34 @@
 ---
 title: Aktien
-summary: Mit einer Aktie besitzt du einen kleinen Anteil an einem Unternehmen.
+summary: Eine Aktie ist ein Anteil an einem Unternehmen.
 weight: 5
 category: market
-label: Unternehmen besitzen
-benefit: An Unternehmensentwicklung teilhaben
-drawback: Einzelne Firmen können scheitern
+label: Unternehmensanteil
+benefit: Beteiligung über Kurs und Dividende
+drawback: Totalverlust möglich
+risk: Sehr hoch bei Einzelaktien
+riskDetail: Der Wert hängt von einem einzigen Unternehmen ab. Der Kurs kann stark und dauerhaft fallen; bei einer Insolvenz droht der Totalverlust.
+expectedReturn: Nicht pauschal schätzbar
+returnDetail: Die Rendite besteht aus Kursänderung und Dividenden, abzüglich Kosten. Für eine einzelne Aktie lässt sie sich nicht verlässlich vorhersagen; Dividenden kann das Unternehmen kürzen oder streichen.
 benefits:
-  - Kursgewinne und Dividenden sind möglich
-  - Unternehmen gezielt selbst auswählen
+  - Kursgewinne und Dividenden möglich
+  - Unternehmen selbst auswählen
 drawbacks:
-  - Hohe Schwankungen bis zum Totalverlust möglich
-  - Auswahl und breite Streuung erfordern Aufwand
+  - Starke Kursschwankungen bis zum Totalverlust
+  - Breite Streuung erfordert viele Einzelkäufe
 ---
 
-## So funktioniert’s
+## So funktioniert es
 
-Du kaufst eine [Aktie](/finance-intro/glossar/#aktie) über einen [Broker](/finance-intro/glossar/#broker) und verwahrst sie im [Depot](/finance-intro/glossar/#depot). Der Kurs verändert sich; manche Unternehmen zahlen außerdem einen Teil ihres Gewinns als Dividende aus, aber nicht garantiert.
+Du kaufst [Aktien](/finance-intro/glossar/#aktie) über einen [Broker](/finance-intro/glossar/#broker) und verwahrst sie im [Depot](/finance-intro/glossar/#depot). Der Kurs ergibt sich aus Angebot und Nachfrage an der Börse. Manche Unternehmen zahlen einen Teil ihres Gewinns als Dividende aus.
 
-## Wann passt das?
+## Wofür es sich eignet
 
-Wenn du dich mit Unternehmen beschäftigen möchtest und Verluste finanziell tragen kannst. Geld für baldige Ausgaben gehört nicht in eine Anlage, deren Verkaufspreis stark schwanken kann.
+Wenn du dich mit einzelnen Unternehmen beschäftigen willst und Verluste verkraften kannst. Geld, das du in den nächsten Jahren brauchst, gehört nicht in Einzelaktien.
 
-## Gut zu wissen
+## Worauf du achten solltest
 
-Eine bekannte Marke ist noch keine sichere Geldanlage. [Diversifikation](/finance-intro/glossar/#diversifikation) über viele Unternehmen, Länder und Branchen senkt die Abhängigkeit von einzelnen Firmen, beseitigt aber nicht das Marktrisiko; Kauf- und Verkaufskosten mindern die [Rendite](/finance-intro/glossar/#rendite).
+Eine bekannte Marke macht eine Aktie nicht sicherer. Wer auf viele Unternehmen, Branchen und Länder verteilt ([Diversifikation](/finance-intro/glossar/#diversifikation)), hängt weniger von einzelnen Firmen ab, trägt aber weiter das Risiko fallender Märkte. Ordergebühren mindern die [Rendite](/finance-intro/glossar/#rendite).
 
 ## Quellen
 

@@ -1,31 +1,36 @@
 ---
 title: Sparbuch
-summary: Das klassische Sparbuch ist ein Sparkonto mit meist variablem Zins und Auszahlungsregeln.
+summary: Ein Sparkonto mit variablem Zins, bei dem größere Abhebungen eine Kündigungsfrist haben.
 weight: 3
 category: classic
-label: Klassisch sparen
-benefit: Einfaches Sparen ohne Börsenkurse
-drawback: Größere Auszahlungen oft nur mit Frist
+label: Mit Kündigungsfrist
+benefit: Einfach, auch für kleine Beträge
+drawback: Größere Beträge erst nach Kündigung
+risk: Niedrig
+riskDetail: Bis 100.000 Euro je Person und Bank gesetzlich geschützt. Bei niedrigem Zins verliert das Guthaben durch Inflation an Kaufkraft.
+expectedReturn: Variabler Zins, im Schnitt 0,76 % pro Jahr
+returnDetail: Durchschnittszins neuer Spareinlagen privater Haushalte mit bis zu drei Monaten Kündigungsfrist im September 2026 laut Bundesbank. Der Zins deiner Bank kann davon abweichen.
 benefits:
-  - Regelmäßig auch mit kleinen Beträgen sparen
-  - Einlagensicherung bei erfassten Banken
+  - Regelmäßig auch kleine Beträge sparen
+  - Gesetzliche Einlagensicherung bis 100.000 Euro
 drawbacks:
-  - Häufig niedrige und veränderliche Zinsen
-  - Kündigungsfristen begrenzen die Verfügbarkeit
+  - Zins oft niedrig und variabel
+  - Kündigungsfrist für größere Auszahlungen
 ---
 
-## So funktioniert’s
+## So funktioniert es
 
-Du zahlst Geld auf ein Sparkonto ein; ein Buch oder eine digitale Übersicht dokumentiert dein Guthaben. Es gibt meist keine feste Laufzeit, aber Regeln für Auszahlungen.
+Du zahlst Geld auf ein Sparkonto ein; das Guthaben steht im Sparbuch oder in einer digitalen Übersicht. Es gibt keine feste Laufzeit, aber Regeln für Auszahlungen.
 
-## Wann passt das?
+## Wofür es sich eignet
 
-Wenn dir eine einfache, vertraute Sparform wichtig ist und du ihre Bedingungen kennst. Vergleiche Zins und [Liquidität](/finance-intro/glossar/#liquiditaet) auch mit Tagesgeld.
+Für regelmäßiges Sparen kleiner Beträge bei der eigenen Bank. Vergleiche Zins und Verfügbarkeit vorher mit [Tagesgeld](/finance-intro/tagesgeld/).
 
-## Gut zu wissen
+## Worauf du achten solltest
 
-Häufig sind ohne Kündigung nur bis zu 2.000 Euro im Kalendermonat verfügbar; für größere Summen gilt oft eine dreimonatige Kündigungsfrist. Entscheidend ist dein Vertrag, sonst können Vorschusszinsen anfallen; prüfe außerdem die [Einlagensicherung](/finance-intro/glossar/#einlagensicherung) des Instituts.
+Ohne Kündigung kannst du oft nur bis zu 2.000 Euro pro Kalendermonat abheben; für größere Beträge gilt meist eine Kündigungsfrist von drei Monaten. Hebst du vorher mehr ab, kann die Bank Vorschusszinsen verlangen. Maßgeblich ist dein Vertrag.
 
 ## Quellen
 
 - [BaFin: Sparkonto und Sparbuch](https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/spareinlagen/sparkonto/sparkonto.html)
+- [Deutsche Bundesbank: MFI-Zinsstatistik, Kündigungsfrist bis drei Monate](https://statistiken.bundesbank.de/statistiken-de/zeitreihen/BBIM1/M.DE.B.L23.D.R.A.2250.EUR.N)

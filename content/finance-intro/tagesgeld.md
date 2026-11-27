@@ -1,30 +1,34 @@
 ---
 title: Tagesgeld
-summary: Auf einem Tagesgeldkonto bleibt dein Erspartes flexibel verfügbar.
+summary: Ein Sparkonto mit variablem Zins, von dem du jederzeit Geld abheben kannst.
 weight: 1
 category: classic
-label: Flexibel sparen
-benefit: Ohne feste Laufzeit verfügbar
-drawback: Der Zinssatz kann sinken
+label: Täglich verfügbar
+benefit: Jederzeit verfügbar
+drawback: Zins kann jederzeit sinken
+risk: Niedrig
+riskDetail: Bis 100.000 Euro je Person und Bank gesetzlich geschützt. Liegt der Zins unter der Inflation, verliert das Guthaben an Kaufkraft.
+expectedReturn: Variabler Zins, z. B. 2 % pro Jahr
+returnDetail: Bei 2 % Zins bringen 1.000 Euro nach einem Jahr 20 Euro vor Steuern. Bei Aktionszinsen zählt auch der Zins nach Ablauf der Aktion.
 benefits:
-  - Ein- und Auszahlungen ohne feste Laufzeit
-  - Einlagensicherung bei erfassten Banken
+  - Ein- und Auszahlungen jederzeit, ohne Laufzeit
+  - Gesetzliche Einlagensicherung bis 100.000 Euro
 drawbacks:
-  - Zinsen sind meist variabel
-  - Inflation kann die Kaufkraft verringern
+  - Zins ist variabel
+  - Kaufkraftverlust, wenn die Inflation höher ist als der Zins
 ---
 
-## So funktioniert’s
+## So funktioniert es
 
-Du überweist Geld auf ein separates Konto und bekommst dafür Zinsen. Für Auszahlungen geht es meist zuerst zurück auf dein Girokonto; Tagesgeld ersetzt kein Konto zum Bezahlen.
+Du überweist Geld vom Girokonto auf das Tagesgeldkonto und bekommst dafür Zinsen. Auszahlungen gehen zurück aufs Girokonto; direkt bezahlen kannst du vom Tagesgeldkonto nicht.
 
-## Wann passt das?
+## Wofür es sich eignet
 
-Wenn du Geld für unerwartete Ausgaben oder ein nahes Sparziel zurücklegen möchtest. Die hohe [Liquidität](/finance-intro/glossar/#liquiditaet) ist dabei wichtiger als eine langfristig festgelegte Verzinsung.
+Für den Notgroschen und für Geld, das du in den nächsten Monaten brauchst. Hier zählt die [Liquidität](/finance-intro/glossar/#liquiditaet) mehr als ein hoher Zins.
 
-## Gut zu wissen
+## Worauf du achten solltest
 
-Aktionszinsen können nur kurz gelten oder an Bedingungen geknüpft sein. Prüfe die tatsächliche Bank hinter dem Angebot und ihre [Einlagensicherung](/finance-intro/glossar/#einlagensicherung): Bei erfassten Instituten sind grundsätzlich insgesamt 100.000 Euro je Person und Bank geschützt, nicht je Konto.
+Aktionszinsen gelten oft nur einige Monate oder nur für Neukunden. Prüfe, welche Bank hinter dem Angebot steht: Die [Einlagensicherung](/finance-intro/glossar/#einlagensicherung) schützt 100.000 Euro je Person und Bank, nicht je Konto.
 
 ## Quellen
 

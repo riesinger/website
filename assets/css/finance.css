@@ -16,6 +16,7 @@
 .section-nav a:last-child { margin-left: auto; background: transparent; color: var(--muted); }
 .section-nav svg { width: 14px; height: 14px; margin-left: 4px; }
 .section-nav a:hover { box-shadow: inset 0 0 0 1px var(--border); }
+.comparison-note { max-width: 740px; margin-top: 18px; color: var(--muted); font-size: 13px; }
 .investment-section { padding-top: 36px; }
 .investment-section + .investment-section { padding-top: 44px; }
 .category-heading { display: flex; align-items: center; gap: 14px; }
@@ -31,6 +32,12 @@
 .tag { display: inline-block; width: fit-content; padding: 3px 9px; background: var(--soft); border-radius: 20px; color: var(--muted); font-size: 11px; line-height: 1.5; }
 .investment-card h3 { font-size: 19px; font-weight: 600; line-height: 1.3; letter-spacing: -.025em; overflow-wrap: anywhere; }
 .card-summary { color: var(--muted); font-size: 13px; line-height: 1.6; margin-top: 10px; min-height: 6.4em; }
+.investment-metrics { display: grid; gap: 10px; margin: 14px 0 0; padding: 12px 14px; border-radius: 10px; background: var(--soft); }
+.investment-metrics dt { color: var(--muted); font-size: 12px; line-height: 1.4; }
+.investment-metrics dd { margin: 3px 0 0; font-size: 13px; font-weight: 600; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.investment-metrics-detail { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin: 0; padding: 24px; border-radius: 18px; }
+.investment-metrics-detail dd { font-size: 16px; }
+.investment-metrics-detail p { margin-top: 8px; color: var(--muted); font-size: 14px; font-weight: 400; line-height: 1.6; }
 .card-tradeoffs { display: grid; gap: 10px; border-top: 1px solid var(--border); padding-top: 16px; margin: 18px 0 22px; font-size: 12px; line-height: 1.5; }
 .card-tradeoffs > div { display: flex; gap: 8px; }
 .card-tradeoffs dt { display: flex; padding-top: 1px; }
@@ -92,7 +99,7 @@
 }
 @media (max-width: 480px) {
     .finance-site .brand > span:last-child { max-width: 90px; line-height: 1.25; }
-    .investment-grid, .tradeoff-grid { grid-template-columns: 1fr; }
+    .investment-grid, .investment-metrics-detail, .tradeoff-grid { grid-template-columns: 1fr; }
     .card-summary { min-height: 0; }
     .investment-card { padding: 24px; }
     .card-heading { margin-bottom: 16px; }

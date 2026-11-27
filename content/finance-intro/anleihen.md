@@ -1,30 +1,34 @@
 ---
 title: Anleihen
-summary: Mit einer Anleihe leihst du einem Staat oder Unternehmen Geld zu festgelegten Bedingungen.
+summary: Mit einer Anleihe leihst du einem Staat oder Unternehmen Geld zu festen Bedingungen.
 weight: 8
 category: market
-label: Geld verleihen
-benefit: Vereinbarte Zahlungen und Fälligkeit
-drawback: Schuldnerausfall und Kursverluste möglich
+label: Kredit an Staat oder Firma
+benefit: Zahlungen und Laufzeit stehen fest
+drawback: Ausfall und Kursverluste möglich
+risk: Je nach Schuldner und Laufzeit
+riskDetail: Kurze Laufzeit und ein zahlungsfähiger Staat bedeuten meist wenig Risiko, lange Laufzeiten und schwache Unternehmen deutlich mehr. Verkaufst du vor Fälligkeit, sind Verluste möglich.
+expectedReturn: Beim Kauf berechenbar
+returnDetail: Die Rendite bis Fälligkeit ergibt sich aus Kaufpreis, Zinszahlungen und Rückzahlung. Kaufst du eine Anleihe für 100 Euro, die nach einem Jahr 103 Euro zahlt, sind das 3 % vor Kosten und Steuern, wenn der Schuldner zahlt. Verkaufst du vorher, entscheidet der dann gültige Kurs.
 benefits:
-  - Bei klassischen Anleihen feste Zinszahlungen vereinbart
-  - Laufzeit gezielt auswählbar
+  - Zinszahlungen und Rückzahlung vertraglich vereinbart
+  - Laufzeit frei wählbar
 drawbacks:
-  - Herausgeber kann Zinsen oder Rückzahlung schuldig bleiben
-  - Steigende Marktzinsen können den Kurs drücken
+  - Schuldner kann ausfallen
+  - Steigende Marktzinsen drücken den Kurs
 ---
 
-## So funktioniert’s
+## So funktioniert es
 
-Der Herausgeber einer Anleihe heißt Emittent und schuldet dir die vereinbarten Zahlungen. Bei einer klassischen festverzinslichen Anleihe sind das laufende Zinsen und am Ende der Nennbetrag, sofern der Schuldner zahlungsfähig bleibt.
+Der Herausgeber der Anleihe (Emittent) schuldet dir regelmäßige Zinsen und am Ende der Laufzeit den Nennbetrag, solange er zahlungsfähig bleibt.
 
-## Wann passt das?
+## Wofür es sich eignet
 
-Wenn du Zahlungszeitpunkte planen möchtest und die Zahlungsfähigkeit des Schuldners sowie die Bedingungen beurteilen kannst. Eine einzelne Anleihe und ein Anleihenfonds sind nicht dasselbe: Viele Fonds ersetzen fällige Anleihen laufend und haben keinen festen Rückzahlungstermin.
+Wenn du Zahlungstermine planen willst und einschätzen kannst, wie zahlungsfähig der Schuldner ist. Ein Anleihenfonds funktioniert anders: Er ersetzt fällige Anleihen laufend durch neue und hat keinen festen Rückzahlungstermin.
 
-## Gut zu wissen
+## Worauf du achten solltest
 
-Auch Staatsanleihen haben Ausfall- und Zinsänderungsrisiken: Steigen Marktzinsen, fallen meist die Kurse bestehender festverzinslicher Anleihen, besonders bei langer Restlaufzeit. Verkaufst du vor Fälligkeit, sind deshalb Verluste möglich; der Kaufpreis kann außerdem vom später zurückgezahlten Nennbetrag abweichen. Der Kupon, also der vereinbarte Zins auf den Nennbetrag, ist daher nicht gleich deiner [Rendite](/finance-intro/glossar/#rendite); Anleihen fallen nicht unter die [Einlagensicherung](/finance-intro/glossar/#einlagensicherung).
+Auch Staatsanleihen können ausfallen. Steigen die Marktzinsen, fallen die Kurse bestehender Anleihen, bei langen Restlaufzeiten stärker. Weicht der Kaufpreis vom Nennbetrag ab, ist der Kupon (der Zins auf den Nennbetrag) nicht deine [Rendite](/finance-intro/glossar/#rendite). Anleihen fallen nicht unter die [Einlagensicherung](/finance-intro/glossar/#einlagensicherung).
 
 ## Quellen
 

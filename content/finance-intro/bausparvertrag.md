@@ -1,30 +1,34 @@
 ---
 title: Bausparvertrag
-summary: Ein Bausparvertrag verbindet eine Sparphase mit der Möglichkeit eines späteren Wohnkredits.
+summary: Du sparst einen Teil der Bausparsumme an und kannst danach ein Darlehen für Wohnzwecke bekommen.
 weight: 4
 category: classic
-label: Wohnen planen
-benefit: Späterer Darlehenszins vorab vereinbart
-drawback: Gebühren und feste Bedingungen
+label: Für Wohneigentum
+benefit: Darlehenszins steht vorab fest
+drawback: Abschlussgebühr und starre Bedingungen
+risk: Niedrig beim Sparguthaben
+riskDetail: Das Guthaben fällt unter die Einlagensicherung. Die Abschlussgebühr wird aber von deinen Einzahlungen abgezogen; kündigst du früh, bekommst du womöglich weniger zurück, als du eingezahlt hast.
+expectedReturn: Nach Gebühren oft niedrig
+returnDetail: Die Rendite der Sparphase ergibt sich aus Guthabenzins, Gebühren und gegebenenfalls Förderung. Ohne Förderung können die Gebühren den Zinsertrag übersteigen. Ein günstiger Darlehenszins spart später Geld, zählt aber nicht zur Rendite.
 benefits:
-  - Darlehenskonditionen frühzeitig vereinbart
-  - Förderung bei erfüllten Voraussetzungen möglich
+  - Darlehenszins wird beim Abschluss festgelegt
+  - Staatliche Förderung bei erfüllten Voraussetzungen
 drawbacks:
-  - Abschlussgebühr belastet das Sparguthaben
-  - Auszahlungstermin nicht von Beginn an garantiert
+  - Abschlussgebühr mindert das Guthaben
+  - Zuteilungstermin steht nicht fest
 ---
 
-## So funktioniert’s
+## So funktioniert es
 
-Zuerst sparst du einen Teil der vereinbarten Bausparsumme an. Wenn die Zuteilungsvoraussetzungen erfüllt sind, kannst du zusätzlich ein Bauspardarlehen beantragen; dafür müssen auch Kreditwürdigkeit und gegebenenfalls Sicherheiten passen.
+Du sparst einen vereinbarten Teil der Bausparsumme an. Sind die Zuteilungsvoraussetzungen erfüllt, kannst du das Bauspardarlehen beantragen. Die Bausparkasse prüft dann deine Kreditwürdigkeit und verlangt gegebenenfalls Sicherheiten.
 
-## Wann passt das?
+## Wofür es sich eignet
 
-Wenn du eine konkrete spätere Wohnfinanzierung oder Modernisierung planst und die gesamten Kosten vergleichen möchtest. Als bloßer Spartopf ist der Vertrag wegen Gebühren und oft niedriger Guthabenzinsen nicht automatisch sinnvoll.
+Wenn du in einigen Jahren kaufen, bauen oder modernisieren willst und dir den Darlehenszins schon heute sichern möchtest. Nur zum Sparen lohnt sich ein Bausparvertrag wegen Gebühren und niedriger Guthabenzinsen selten.
 
-## Gut zu wissen
+## Worauf du achten solltest
 
-Das Darlehen ist für wohnwirtschaftliche Zwecke vorgesehen und muss zurückgezahlt werden; ein vorher genannter Zuteilungstermin ist zunächst nur eine Schätzung. Prüfe Tarifbedingungen, Spar- und Tilgungsraten sowie Abschlussgebühr; staatliche Förderung hängt unter anderem von Einkommen und Verwendung ab. Für das Sparguthaben ist die [Einlagensicherung](/finance-intro/glossar/#einlagensicherung) des konkreten Instituts zu prüfen, nicht pauschal der ganze Vertrag als geschützt anzusehen.
+Das Darlehen darf nur für wohnwirtschaftliche Zwecke verwendet werden. Ein beim Abschluss genannter Zuteilungstermin ist eine Schätzung. Vergleiche Abschlussgebühr, Spar- und Tilgungsraten; ob du Förderung bekommst, hängt unter anderem von Einkommen und Verwendungszweck ab. Prüfe außerdem, welchem System der [Einlagensicherung](/finance-intro/glossar/#einlagensicherung) die Bausparkasse angehört.
 
 ## Quellen
 

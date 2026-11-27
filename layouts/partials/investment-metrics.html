@@ -1,0 +1,10 @@
+<dl class="investment-metrics{{ if .detail }} investment-metrics-detail{{ end }}">
+    <div>
+        <dt>Risiko</dt>
+        <dd>{{ .params.risk }}{{ if .detail }}<p>{{ .params.riskDetail }}</p>{{ end }}</dd>
+    </div>
+    <div>
+        <dt>Erwartete Rendite</dt>
+        <dd>{{ .params.expectedReturn }}{{ if .detail }}<p>{{ .params.returnDetail }}</p>{{ end }}</dd>
+    </div>
+</dl>
